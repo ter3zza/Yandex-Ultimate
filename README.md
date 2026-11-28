@@ -1,5 +1,6 @@
 # 🎵 Яндекс Ультимейт / Yandex Ultimate
-<img width="653" height="244" alt="изображение" src="https://github.com/user-attachments/assets/91f7e801-bb61-47db-822d-99342d4c7d8a" />
+
+
 
 > **🌐 Выберите язык / Choose language:**  
 > [🇷🇺 Русская версия](#-русская-версия) • [🇬🇧 English version](#-english-version)
