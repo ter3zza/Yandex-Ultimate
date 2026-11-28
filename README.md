@@ -46,7 +46,7 @@
 
 1. **Клонируйте репозиторий:**
    ```bash
-   git clone [https://github.com/ВАШ_НИК/yandex-ultimate.git](https://github.com/ВАШ_НИК/yandex-ultimate.git)
+   git clone [https://github.com/ter3zza/yandex-ultimate.git](https://github.com/ter3zza/yandex-ultimate.git)
    ```
 2. **Перейдите в директорию проекта:**
    ```bash
@@ -131,7 +131,7 @@ Make sure you have **Git** and **Node.js** (LTS version recommended) installed o
 
 1. **Clone the repository:**
    ```bash
-   git clone [https://github.com/YOUR_USERNAME/yandex-ultimate.git](https://github.com/YOUR_USERNAME/yandex-ultimate.git)
+   git clone [https://github.com/ter3zza/yandex-ultimate.git](https://github.com/ter3zza/yandex-ultimate.git)
    ```
 2. **Navigate to the project directory:**
    ```bash
