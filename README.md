@@ -1,6 +1,10 @@
 # 🎵 Яндекс Ультимейт / Yandex Ultimate
 
---------------------------------------------------------------------**[Download](../../releases)**---------------------------------------------------------------------------
+<p align="center">
+  <a href="../../releases">
+    <img src="https://img.shields.io/badge/⬇️_СКАЧАТЬ_/_DOWNLOAD-Яндекс_Ультимейт-ffcc00?style=for-the-badge&logoColor=black" alt="Скачать Яндекс Ультимейт / Download Yandex Ultimate" height="45">
+  </a>
+</p>
 
 > **🌐 Выберите язык / Choose language:**  
 > [🇷🇺 Русская версия](#-русская-версия) • [🇬🇧 English version](#-english-version)
@@ -38,7 +42,7 @@
 ### 🚀 Установка и запуск
 
 #### Способ 1: Готовая сборка (для обычных пользователей)
-1. Перейдите во вкладку **[Releases](../../releases)** в правой части страницы репозитория.
+1. Нажмите кнопку **«СКАЧАТЬ / DOWNLOAD»** вверху страницы или перейдите во вкладку **[Releases](../../releases)** справа.
 2. Скачайте актуальный установщик или архив для вашей операционной системы (например, `Yandex-Ultimate-Setup.exe` для Windows).
 3. Запустите установщик и дождитесь завершения установки.
 4. Откройте **Яндекс Ультимейт** и войдите в свой **аккаунт Яндекса**.
@@ -123,7 +127,7 @@
 ### 🚀 Installation & Setup
 
 #### Option 1: Pre-built Release (Recommended for Users)
-1. Go to the **[Releases](../../releases)** section on the right side of this repository.
+1. Click the **DOWNLOAD** button at the top of the page or go to the **[Releases](../../releases)** section on the right.
 2. Download the latest installer or archive for your OS (e.g., `Yandex-Ultimate-Setup.exe` for Windows).
 3. Run the installer and follow the on-screen instructions.
 4. Launch **Yandex Ultimate** and log in with your **Yandex Account**.
@@ -161,12 +165,6 @@ Make sure you have **Git** and **Node.js** (LTS version recommended) installed o
 | Quick Search (tracks, artists, albums) | `Ctrl + K` |
 | Play / Pause | `Space` |
 | Custom Global Hotkeys | Configurable in **Settings** |
-
----
-
-### 📸 Screenshots
-
-> 💡 *Tip: Drag and drop 2–3 screenshots of your app directly into the GitHub file editor — GitHub will automatically upload them and generate image links.*
 
 ---
 
